@@ -1,0 +1,15 @@
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\bin\Debug\net8.0\CustomListTask.exe
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\bin\Debug\net8.0\CustomListTask.deps.json
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\bin\Debug\net8.0\CustomListTask.runtimeconfig.json
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\bin\Debug\net8.0\CustomListTask.dll
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\bin\Debug\net8.0\CustomListTask.pdb
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\obj\Debug\net8.0\CustomListTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\obj\Debug\net8.0\CustomListTask.AssemblyInfoInputs.cache
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\obj\Debug\net8.0\CustomListTask.AssemblyInfo.cs
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\obj\Debug\net8.0\CustomListTask.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\obj\Debug\net8.0\CustomListTask.sourcelink.json
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\obj\Debug\net8.0\CustomListTask.dll
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\obj\Debug\net8.0\refint\CustomListTask.dll
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\obj\Debug\net8.0\CustomListTask.pdb
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\obj\Debug\net8.0\CustomListTask.genruntimeconfig.cache
+C:\Users\Lenovo\OneDrive\Desktop\Record\CustomListTask\obj\Debug\net8.0\ref\CustomListTask.dll
